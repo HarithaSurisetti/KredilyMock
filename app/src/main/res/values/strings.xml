@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Location Tracker</string>
+    <string name="start_tracking">Start Tracking</string>
+    <string name="stop_tracking">Stop Tracking</string>
+    <string name="force_sync">Force Sync Now</string>
+    <string name="tracking_active">Tracking Active</string>
+    <string name="tracking_stopped">Tracking Stopped</string>
+    <string name="network_online">Online</string>
+    <string name="network_offline">Offline</string>
+    <string name="pending_logs">Pending Logs: %d</string>
+    <string name="notification_title">Location Tracking Active</string>
+    <string name="notification_text">Recording your location...</string>
+    <string name="info_text">Location updates are collected every 10 seconds and automatically synced when online. All data is stored securely with zero data loss guarantee.</string>
+</resources>

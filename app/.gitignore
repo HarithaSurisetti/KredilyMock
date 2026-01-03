@@ -1,0 +1,50 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+build/
+
+# Gradle files
+.gradle/
+# NOTE: Never ignore gradle-wrapper.jar or gradle-wrapper.properties!
+# They are needed to build the project.
+
+# Local configuration file
+local.properties
+
+# IntelliJ IDEA
+*.iml
+.idea/
+*.ipr
+*.iws
+
+# Android Studio
+.DS_Store
+captures/
+.externalNativeBuild
+.cxx
+
+# Keystore files
+*.jks
+*.keystore
+
+# Android Profiler
+*.hprof
+
+# Version control
+.svn/
+
+# OS-specific
+Thumbs.db
