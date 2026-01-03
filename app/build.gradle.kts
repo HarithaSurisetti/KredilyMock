@@ -71,6 +71,7 @@ dependencies {
     implementation("androidx.room:room-ktx:2.6.1")
     implementation(libs.androidx.lifecycle.runtime.compose)
     implementation(libs.androidx.appcompat)
+    implementation(libs.androidx.ui.test.junit4)
     ksp("androidx.room:room-compiler:2.6.1")
 
     // --- WorkManager ---

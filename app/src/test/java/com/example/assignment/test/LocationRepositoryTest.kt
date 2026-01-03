@@ -1,6 +1,7 @@
 package com.example.assignment.test
 
 
+import android.annotation.SuppressLint
 import androidx.arch.core.executor.testing.InstantTaskExecutorRule
 import com.example.assignment.locationtracker.data.LocationDao
 import com.example.assignment.locationtracker.data.LocationEntity
@@ -99,6 +100,7 @@ class LocationRepositoryTest {
     }
 
     // Helper to handle Mockito's null safety with Kotlin
+    @SuppressLint("CheckResult")
     private fun <T> any(): T {
         Mockito.any<T>()
         return null as T
